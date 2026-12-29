@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+
+# IDE & OS
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local game dumps & temporary packages
+*.zip
+*.txt
+!ИНСТРУКЦИЯ.txt
+dummy_dlls/
+tools/

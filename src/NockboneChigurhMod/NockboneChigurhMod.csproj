@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>NockboneChigurhMod</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(BepInExCoreDir)\BepInEx.Core.dll" />
+    <Reference Include="$(BepInExCoreDir)\BepInEx.Unity.IL2CPP.dll" />
+    <Reference Include="$(BepInExCoreDir)\0Harmony.dll" />
+    <Reference Include="$(BepInExCoreDir)\Il2CppInterop.Runtime.dll" />
+    <Reference Include="$(BepInExCoreDir)\Il2CppInterop.Common.dll" />
+    <Reference Include="$(BepInExInteropDir)\Il2Cppmscorlib.dll" />
+    <Reference Include="$(BepInExInteropDir)\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(BepInExInteropDir)\UnityEngine.PhysicsModule.dll" />
+    <Reference Include="$(BepInExInteropDir)\UnityEngine.AudioModule.dll" />
+    <Reference Include="$(BepInExInteropDir)\UnityEngine.UI.dll" />
+    <Reference Include="$(BepInExInteropDir)\UnityEngine.UIModule.dll" />
+    <Reference Include="$(BepInExInteropDir)\UnityEngine.TextRenderingModule.dll" />
+    <Reference Include="$(BepInExInteropDir)\Unity.Netcode.Runtime.dll" />
+    <Reference Include="$(BepInExInteropDir)\Unity.InputSystem.dll" />
+    <Reference Include="$(BepInExInteropDir)\Nockbone.dll" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="chigurh_shotgun.wav" />
+  </ItemGroup>
+</Project>

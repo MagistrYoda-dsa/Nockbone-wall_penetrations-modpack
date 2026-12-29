@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- Override on build with: dotnet build -p:NockboneDir="C:\Path\To\Nockbone V1.0.4.8" -->
+    <NockboneDir Condition="'$(NockboneDir)' == ''">E:\Games\Nockbone V1.0.4.8</NockboneDir>
+    <BepInExCoreDir>$(NockboneDir)\BepInEx\core</BepInExCoreDir>
+    <BepInExInteropDir>$(NockboneDir)\BepInEx\interop</BepInExInteropDir>
+  </PropertyGroup>
+</Project>
